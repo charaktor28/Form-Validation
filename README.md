@@ -1,10 +1,10 @@
 # Form-Validation
 
-[Открыть форму](https://charaktor28.github.io/Calculator/)
+[Открыть форму](https://charaktor28.github.io/Form-Validation/)
 
 ## Задание
 1. Добавить проверку пароля на сложность
 2. Подтверждение пароля
 3. Подтверждение регистрации на почту
 4. Используя localStorage или sessionStorage передать данные, введенные в
-инпуты формы, на html-новую страницу.
+инпуты формы, на html-новую страницу
