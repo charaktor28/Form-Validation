@@ -1,0 +1,89 @@
+/* сброс стандартных отступов браузера */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: sans-serif; }
+.container { display: flex; flex-direction: row; }
+
+/* левая цветная часть */
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 55%;
+  min-height: 100vh;
+  padding: 10px 20px;
+  background-color: #f2796e;
+}
+.image {
+  height: 65%;
+  min-height: 300px;
+  background: url("illustration.svg") no-repeat center / contain;
+}
+
+/* форма и карточка после регистрации */
+form, .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 45%;
+  padding: 50px;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+.title { font-size: 25px; font-weight: bold; margin-bottom: 20px; }
+label { display: block; margin-bottom: 5px; }
+form div { position: relative; margin-bottom: 15px; }
+/* поля ввода */
+form div input {
+  width: 100%;
+  height: 40px;
+  padding: 0 35px;
+  border: 2px solid #c4c4c4;
+  border-radius: 8px;
+  outline: none;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+input:focus { border-color: #f2796e; }
+form div i { position: absolute; padding: 12px 10px; }
+
+/* значки ошибки и успеха, сначала скрыты */
+.success-icon, .failure-icon { right: 0; opacity: 0; }
+.failure-icon, .error { color: red; }
+.success-icon { color: green; }
+form .error { font-size: 14.5px; margin: 5px 0 0; }
+
+/* список требований к паролю */
+.rules { list-style: none; margin-bottom: 15px; font-size: 14px; line-height: 1.6; }
+.rules li { color: #c00; }
+.rules li::before { content: "✖ "; }
+.rules li.valid { color: green; }
+.rules li.valid::before { content: "✔ "; }
+
+/* кнопка */
+button {
+  width: 100%;
+  height: 45px;
+  margin-top: 15px;
+  background-color: #f2796e;
+  border: 2px solid #f2796e;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+button:hover { opacity: 0.8; }
+
+/* страница после регистрации */
+.card { width: 100%; max-width: 420px; min-height: 100vh; margin: 0 auto; }
+.card p { margin-bottom: 10px; overflow-wrap: anywhere; }
+.card a { margin-top: 15px; color: #f2796e; }
+
+/* планшеты и телефоны */
+@media (max-width: 900px) {
+  .container { flex-direction: column; }
+  form, .content { width: 100%; }
+  .content { min-height: 0; }
+  .image { height: 50vh; }
+}
+@media (max-width: 425px) {
+  form, .card { padding: 20px; }
+}
