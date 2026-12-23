@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Полученные данные</title>
+<style>
+  body { margin: 0; min-height: 100vh; padding: 24px; box-sizing: border-box;
+         font-family: "Segoe UI", sans-serif; color: #3b2a25;
+         background: linear-gradient(#fdebd3, #f7c9a9); }
+  main { max-width: 360px; margin: 0 auto; padding: 16px; background: #fffaf4;
+         border-radius: 16px; overflow-wrap: anywhere; }
+  a { color: #9c3d24; }
+</style>
+</head>
+<body>
+<main>
+  <h2>Полученные данные</h2>
+  <p>Имя: <b id="name"></b></p>
+  <p>Группа: <b id="group"></b></p>
+  <p>Комментарий: <b id="comment"></b></p>
+  <a href="index.html">Назад к графику</a>
+</main>
+<script>
+// Читаем то, что сохранила первая страница
+for (const key of ["name", "group", "comment"]) {
+  document.getElementById(key).textContent = localStorage.getItem(key) || "нет данных";
+}
+</script>
+</body>
+</html>
